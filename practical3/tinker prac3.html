@@ -1,0 +1,136 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration - SIT Nagpur</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+
+            /* Background image */
+            background-image: url("background.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            height: 100vh;
+
+            /* Align form in center */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Registration form container */
+        .container {
+            width: 380px;
+            padding: 25px;
+
+            background: rgba(0, 0, 0, 0.65);
+            color: white;
+
+            border-radius: 10px;
+        }
+
+        /* Heading */
+        h1 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        /* Form labels */
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        /* Input boxes */
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+
+            border: none;
+            border-radius: 4px;
+
+            background-color: white;
+            color: black;
+        }
+
+        /* Submit button */
+        button {
+            width: 100%;
+            padding: 12px;
+
+            background-color: #ffffff;
+            color: black;
+
+            border: none;
+            border-radius: 5px;
+
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #dddddd;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Event Registration-SIT Nagpur</h1>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email ID</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="Enter mobile number">
+
+            <label>Branch</label>
+            <input type="text" placeholder="Enter your branch">
+
+            <label>College Name</label>
+            <input type="text" placeholder="Enter college name">
+
+            <label>Gender</label>
+            <select>
+                <option>Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label>Event</label>
+            <select>
+                <option>Select Event</option>
+                <option>Technical Event</option>
+                <option>Cultural Event</option>
+                <option>Sports Event</option>
+            </select>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
